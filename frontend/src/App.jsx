@@ -51,6 +51,28 @@ function App() {
       bueno: "Es amable, justo y muy buen amigo.",
       malo: "Le cuesta decidir y a veces piensa mucho en lo que dicen los demás."
     },
+    {
+    nombre: "Cáncer",
+    fecha: "21 Jun - 22 Jul",
+    img: "/foto4.jpg",
+    queEs: "Cáncer es el cuarto signo del zodiaco, representado por un cangrejo que protege su hogar. Su elemento es Agua y su planeta es la Luna, el planeta de las emociones. Cáncer es muy sensible, cariñoso y protector, siempre cuida a los que quiere como si fueran su familia.",
+    comoEs: "Como amigo es muy sensible y cariñoso. Protege a los que quiere como mamá gallina. Llora con las películas y se preocupa mucho por sus amigos.",
+    amistad: "Como amigo es muy protector y siempre te escucha. Te cuida cuando estás triste y te hace sentir mejor.",
+    trabajo: "En el trabajo es muy responsable y dedicado. Le gusta ayudar a los demás y que todo salga bien para todos.",
+    bueno: "Es cariñoso, leal, protector y muy sensible.",
+    malo: "A veces es muy sensible y se enoja o se pone triste fácil.",
+  },
+  {
+    nombre: "Leo",
+    fecha: "23 Jul - 22 Ago",
+    img: "/foto5.jpg",
+    queEs: "Leo es el quinto signo del zodiaco, representado por un león fuerte y valiente. Su elemento es Fuego y su planeta es el Sol, el planeta que da luz y energía. Leo es muy generoso, divertido y le encanta brillar. Tiene mucho corazón y siempre quiere ser el protagonista.",
+    comoEs: "Como amigo es generoso y divertido, le encanta ser el centro de atención. Tiene mucho corazón y siempre te hace reír.",
+    amistad: "Como amigo es muy generoso y leal. Le encanta hacer reír y que todos la pasen bien con él.",
+    trabajo: "En el trabajo es muy líder y creativo. Le gusta mandar y que las cosas salgan perfectas. Motiva a los demás.",
+    bueno: "Es generoso, valiente y con mucha energía.",
+    malo: "A veces quiere ser siempre el centro y le cuesta aceptar que se equivoca.",
+  },
  {
   nombre: "Virgo",
   fecha: "23 Ago - 22 Sep",
@@ -75,6 +97,29 @@ function App() {
   bueno: "Es leal, valiente y muy buen amigo.",
   malo: "A veces es muy celoso y le cuesta perdonar.",
 },
+  {
+    nombre: "Sagitario",
+    fecha: "22 Nov - 21 Dic",
+    img: "/foto9.jpg",
+    queEs: "Sagitario es el noveno signo del zodiaco, representado por un centauro con arco y flecha. Su elemento es Fuego y su planeta es Júpiter, el planeta de la suerte y los viajes. Sagitario es muy libre, alegre y aventurero, siempre busca aprender y vivir cosas nuevas.",
+    comoEs: "Como amigo es aventurero y muy divertido, siempre tiene un plan para salir. Es honesto y dice lo que piensa, aunque a veces sin filtro. Siempre ve el lado bueno.",
+    amistad: "Como amigo es muy divertido y honesto. Le encanta salir, viajar y vivir aventuras con sus amigos. Siempre está de buen humor.",
+    trabajo: "En el trabajo es muy optimista y trabajador. Le gusta aprender cosas nuevas y no le tiene miedo a los retos.",
+    bueno: "Es honesto, divertido, aventurero y muy optimista.",
+    malo: "A veces dice las cosas sin pensar y se aburre rápido.",
+  },
+   {
+    nombre: "Capricornio",
+    fecha: "22 Dic - 19 Ene",
+    img: "/foto10.jpg",
+    queEs: "Capricornio es el décimo signo del zodiaco, representado por una cabra. Su elemento es Tierra y su planeta es Saturno, el planeta de la disciplina. Capricornio es muy responsable, trabajador y serio. Quiere lograr todo lo que se propone y no se rinde.",
+    comoEs: "Como amigo es responsable y serio, pero cuando agarra confianza es muy chistoso. Siempre cumple lo que promete.",
+    amistad: "Como amigo es muy leal y responsable. Aunque sea serio, siempre está para ayudarte cuando lo necesitas.",
+    trabajo: "En el trabajo es muy trabajador y ordenado. Le gusta hacer todo perfecto y no se rinde hasta lograrlo.",
+    bueno: "Es responsable, trabajador y muy leal.",
+    malo: "A veces es muy serio y le cuesta relajarse.",
+  },
+  {
     
   ];
 
