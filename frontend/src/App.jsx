@@ -1,5 +1,6 @@
 import ZodiacCard from "./components/ZodiacCard"
 import "./App.css"
+import Navbar from "./Navbar";
 
 function App() {
   const signos = [
@@ -119,7 +120,7 @@ function App() {
     bueno: "Es responsable, trabajador y muy leal.",
     malo: "A veces es muy serio y le cuesta relajarse.",
   },
-  {
+
     
   ];
 
