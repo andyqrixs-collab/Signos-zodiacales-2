@@ -27,6 +27,18 @@ function App() {
   bueno: "Es amable, creativo y muy buen amigo.",
   malo: "A veces se distrae mucho y le cuesta decir que no.",
 },
+{
+  nombre: "Aries",
+  fecha: "21 Mar - 19 Abr",
+  img: "/foto1.jpg",
+  queEs: "Aries es el primer signo del zodiaco y su símbolo es el carnero. Su elemento es Fuego y su planeta es Marte, el planeta de la energía y la fuerza.",
+  comoEs: "Aries es valiente, directo y con mucha energía. Le gusta ser el primero y no le da miedo decir lo que piensa.",
+  amor: "En el amor es muy apasionado y directo. Cuando le gusta alguien lo demuestra y le gusta cuidar y proteger a su pareja.",
+  amistad: "Como amigo es muy divertido y leal. Siempre te defiende y te anima a hacer cosas nuevas.",
+  trabajo: "En el trabajo es muy trabajador y líder. Le gusta mandar, tomar decisiones y terminar todo rápido.",
+  bueno: "Es valiente, sincero y con mucha energía.",
+  malo: "A veces se enoja rápido y quiere que todo sea ya.",
+},
     {
       nombre: "Libra",
       fecha: "23 Sep - 22 Oct",
