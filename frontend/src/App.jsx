@@ -28,6 +28,18 @@ function App() {
       malo: "Le cuesta decidir y a veces piensa mucho en lo que dicen los demás."
     },
     {
+  nombre: "Virgo",
+  fecha: "23 Ago - 22 Sep",
+  img: "/foto6.jpg",
+  queEs: "Virgo es el signo de la virgen, es el sexto signo del zodiaco y su elemento es Tierra. Su planeta es Mercurio, el planeta de la mente.",
+  comoEs: "Virgo es ordenado, inteligente y muy detallista. Le gusta que todo esté en su lugar y hacer las cosas bien.",
+  amor: "En el amor es fiel y cariñoso, pero a veces le cuesta decir lo que siente. Cuando quiere a alguien lo cuida mucho.",
+  amistad: "Es muy buen amigo, siempre ayuda y da buenos consejos. Le gusta escuchar y estar para los demás.",
+  trabajo: "En el trabajo es muy responsable, le encanta ser ordenado y se esfuerza hasta que todo le sale bien.",
+  bueno: "Es ordenado, inteligente y muy leal.",
+  malo: "A veces es muy exigente y piensa mucho en los detalles."
+},
+    {
   nombre: "Escorpio",
   fecha: "23 Oct - 21 Nov",
   img: "/foto8.jpg",
