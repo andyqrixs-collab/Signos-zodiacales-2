@@ -1,9 +1,14 @@
-import ZodiacCard from "./components/ZodiacCard"
-import "./App.css"
-import Navbar from "./Navbar";
+import ZodiacCard from "./components/ZodiacCard";
+import "./App.css";
 
-function App() {
-  const signos = [
+function Navbar() {
+  return (
+    <nav style={{ background: "#6a0dad", padding: "15px", display: "flex", gap: "20px", justifyContent: "center", flexWrap: "wrap" }}>
+      <a href="#inicio" style={{ color: "white", textDecoration: "none", fontWeight: "bold" }}>Inicio - Lya</a>
+      <a href="#signos" style={{ color: "white", textDecoration: "none", fontWeight: "bold" }}>Signos</a>
+    </nav>
+  );
+const singos = [
         {
       nombre: "Acuario",
       fecha: "20 Ene - 18 Feb",
