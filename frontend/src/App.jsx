@@ -16,6 +16,18 @@ function App() {
       malo: "A veces es muy terco y quiere hacer todo a su manera."
     },
     {
+  nombre: "Piscis",
+  fecha: "19 Feb - 20 Mar",
+  img: "/foto12.jpg",
+  queEs: "Piscis es el último signo del zodiaco y su símbolo es dos peces. Su elemento es Agua y su planeta es Neptuno, el planeta de los sueños y la imaginación.",
+  comoEs: "Piscis es soñador, sensible y muy cariñoso. Tiene mucha imaginación y siempre siente lo que sienten los demás.",
+  amor: "En el amor es muy romántico y tierno. Cuando quiere a alguien lo da todo y le gusta cuidar y hacer sentir especial a su pareja.",
+  amistad: "Como amigo es muy bueno y fiel. Siempre escucha, ayuda y está para ti cuando estás triste.",
+  trabajo: "En el trabajo es muy creativo y dedicado. Le gusta el arte, la música y los trabajos donde puede ayudar a los demás.",
+  bueno: "Es amable, creativo y muy buen amigo.",
+  malo: "A veces se distrae mucho y le cuesta decir que no.",
+},
+    {
       nombre: "Libra",
       fecha: "23 Sep - 22 Oct",
       img: "/foto7.jpg",
