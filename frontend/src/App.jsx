@@ -35,7 +35,7 @@ function App() {
   comoEs: "Virgo es tranquilo, inteligente y muy observador. Le gusta que todo esté limpio y en orden y siempre se fija en los detalles que otros no ven.",
   amor: "En el amor es leal y muy detallista. No siempre dice lo que siente con palabras, pero lo demuestra cuidando y ayudando a la persona que quiere.",
   amistad: "Como amigo es muy confiable. Siempre está cuando lo necesitas, te escucha y te ayuda a resolver tus problemas con calma.",
-  trabajo: "En el trabajo es muy dedicado y responsable. Le gusta hacer las cosas bien y no se rinde hasta que todo queda perfecto.",
+  trabajo: "En el trabajo es muy dedicado y responsable Le gusta hacer las cosas bien y no se rinde hasta que todo queda perfecto.",
   bueno: "Es honesto, inteligente y muy trabajador.",
   malo: "A veces se preocupa demasiado y quiere que todo salga perfecto.",
 },
