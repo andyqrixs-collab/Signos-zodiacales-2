@@ -3,108 +3,58 @@
   padding: 0;
   box-sizing: border-box;
 }
-
 body {
   background-color: #12002b;
-  /* AQUÍ ESTÁN LOS DIBUJITOS - son el fondo */
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Ctext x='20' y='40' font-size='28'%3E✨%3C/text%3E%3Ctext x='120' y='30' font-size='28'%3E🌙%3C/text%3E%3Ctext x='80' y='110' font-size='26'%3E⭐%3C/text%3E%3Ctext x='150' y='130' font-size='26'%3E💜%3C/text%3E%3Ctext x='30' y='170' font-size='28'%3E♎%3C/text%3E%3Ctext x='130' y='180' font-size='28'%3E♒%3C/text%3E%3C/svg%3E");
   font-family: Arial;
   color: white;
   min-height: 100vh;
 }
+/* ESTO ES LO QUE TE FALTABA */
+.navbar {
+  background: #6a0dad;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
 
-.pagina {
+.contenido {
   max-width: 1000px;
   margin: 0 auto;
   padding: 40px 20px;
-  background: rgba(18, 0, 43, 0.82);
-  border-radius: 30px;
 }
 
-.header {
-  text-align: center;
-  margin-bottom: 50px;
+.tarjetas {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
 }
 
-.header h1 {
-  font-size: 50px;
-  font-weight: 900;
-  background: linear-gradient(90deg, #ff00cc, #ffcc00, #00e5ff);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
-.header p {
-  font-size: 22px;
-  color: #fff;
-  margin-top: 10px;
-  background: #2d1b4e;
-  display: inline-block;
-  padding: 8px 25px;
-  border-radius: 20px;
-  border: 1px solid #ff00cc;
-}
-
-.card {
+.tarjeta {
   display: flex;
   gap: 30px;
   align-items: center;
   background: linear-gradient(135deg, #2d1b4e 0%, #1a0b2e 100%);
   border-radius: 25px;
   padding: 30px;
-  margin-bottom: 40px;
   border: 2px solid #7b2ff7;
-  box-shadow: 0 0 25px #7b2ff7, 0 10px 30px rgba(0,0,0,0.5);
+  box-shadow: 0 0 25px #7b2ff7;
 }
 
-.card:hover {
-  transform: scale(1.02);
-  box-shadow: 0 0 35px #ff00cc, 0 10px 30px rgba(0,0,0,0.5);
+.tarjeta-img {
+  width: 200px;
+  border-radius: 20px;
+  border: 3px solid #ffcc00;
 }
 
-.card.al-reves {
-  flex-direction: row-reverse;
-  border-color: #00e5ff;
-  box-shadow: 0 0 25px #00e5ff, 0 10px 30px rgba(0,0,0,0.5);
-}
-
-.texto {
-  flex: 1;
-}
-
-.texto h2 {
-  font-size: 38px;
+.tarjeta-info h2 {
+  font-size: 32px;
   color: #ffcc00;
-  text-shadow: 0 0 10px #ffcc00;
   margin-bottom: 5px;
 }
 
-.fecha {
-  background: linear-gradient(90deg, #ff9800, #ff00cc);
-  color: white;
-  padding: 6px 14px;
-  border-radius: 20px;
-  font-weight: bold;
-  display: inline-block;
-  margin-bottom: 15px;
-}
-
-.texto p {
+.tarjeta-info p {
   margin-bottom: 10px;
   line-height: 1.6;
-  background: rgba(255,255,255,0.05);
-  padding: 8px 12px;
-  border-radius: 10px;
-  border-left: 4px solid #ff00cc;
-}
-
-.texto b {
-  color: #00e5ff;
-}
-
-.foto {
-  width: 350px;
-  border-radius: 20px;
-  border: 3px solid #ffcc00;
-  box-shadow: 0 0 20px #ffcc00;
 }

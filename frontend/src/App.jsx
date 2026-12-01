@@ -4,10 +4,11 @@ import "./App.css";
 function Navbar() {
   return (
     <nav style={{ background: "#6a0dad", padding: "15px", display: "flex", gap: "20px", justifyContent: "center", flexWrap: "wrap" }}>
-      <a href="#inicio" style={{ color: "white", textDecoration: "none", fontWeight: "bold" }}>Inicio - Lya</a>
+      <a href="#inicio" style={{ color: "white", textDecoration: "none", fontWeight: "bold" }}>Inicio</a>
       <a href="#signos" style={{ color: "white", textDecoration: "none", fontWeight: "bold" }}>Signos</a>
     </nav>
   );
+}
 const singos = [
         {
       nombre: "Acuario",
@@ -45,18 +46,30 @@ const singos = [
   bueno: "Es valiente, sincero y con mucha energía.",
   malo: "A veces se enoja rápido y quiere que todo sea ya.",
 },
-    {
-      nombre: "Libra",
-      fecha: "23 Sep - 22 Oct",
-      img: "/foto7.jpg",
-      queEs: "Libra es el signo de la balanza, es el séptimo signo del zodiaco y su elemento es Aire. Su planeta es Venus, el planeta del amor y la belleza.",
-      comoEs: "Libra es justo, amable y siempre busca que todo esté en equilibrio. No le gustan las peleas, prefiere hablar y arreglar todo con calma.",
-      amor: "En el amor es muy romántico y cariñoso, pero a veces le cuesta decidir porque quiere que todos queden felices.",
-      amistad: "Es muy sociable, tiene muchos amigos y le encanta salir, escuchar música y verse bien.",
-      trabajo: "En el trabajo es muy justo, le gusta trabajar en equipo y que todo salga bien para todos.",
-      bueno: "Es amable, justo y muy buen amigo.",
-      malo: "Le cuesta decidir y a veces piensa mucho en lo que dicen los demás."
-    },
+{
+    nombre: "Tauro",
+    fecha: "20 Abr - 20 May",
+    img: "/foto2.jpg",
+    queEs: "Tauro es el signo del toro, es el segundo signo del zodiaco y su elemento es la tierra. Es un signo muy tranquilo y fuerte.",
+    comoEs: "Tauro es tranquilo, paciente y muy leal. Le gusta la comida rica, la música y estar cómodo. Cuando quiere algo, no se rinde hasta conseguirlo.",
+    amor: "En el amor es muy cariñoso y fiel. Le gusta cuidar a su pareja y que lo cuiden. Cuando se enamora, va en serio.",
+    amistad: "Como amigo es muy leal y siempre está ahí para ayudarte. Le gusta pasar tiempo con sus amigos, comer rico y reírse mucho.",
+    trabajo: "En el trabajo es muy trabajador y responsable. Le gusta hacer las cosas bien y con calma. No le gusta que lo apuren.",
+    bueno: "Es leal, paciente y muy cariñoso.",
+    malo: "A veces es muy terco y no le gusta cambiar de opinión.",
+},{
+    nombre: "Géminis",
+    fecha: "21 May - 20 Jun",
+    img: "/foto3.jpg",
+    queEs: "Géminis es el signo de los gemelos, es el tercer signo del zodiaco y su elemento es el aire. Es un signo muy curioso y divertido.",
+    comoEs: "Géminis es alegre, curioso y muy platicador. Le encanta aprender cosas nuevas, hacer amigos y siempre tiene algo que contar.",
+    amor: "En el amor es divertido y cariñoso. Le gusta platicar mucho con su pareja y pasarla bien. Se aburre rápido si todo es muy serio.",
+    amistad: "Como amigo es muy divertido y siempre te hace reír. Le gusta salir, conocer gente nueva y hacer muchos planes.",
+    trabajo: "En el trabajo es muy creativo e inteligente. Le gusta hacer varias cosas a la vez y aprende muy rápido.",
+    bueno: "Es divertido, inteligente y muy sociable.",
+    malo: "A veces cambia mucho de opinión y le cuesta decidirse.",
+},
+   
     {
     nombre: "Cáncer",
     fecha: "21 Jun - 22 Jul",
@@ -91,6 +104,18 @@ const singos = [
   bueno: "Es honesto, inteligente y muy trabajador.",
   malo: "A veces se preocupa demasiado y quiere que todo salga perfecto.",
 },
+ {
+      nombre: "Libra",
+      fecha: "23 Sep - 22 Oct",
+      img: "/foto7.jpg",
+      queEs: "Libra es el signo de la balanza, es el séptimo signo del zodiaco y su elemento es Aire. Su planeta es Venus, el planeta del amor y la belleza.",
+      comoEs: "Libra es justo, amable y siempre busca que todo esté en equilibrio. No le gustan las peleas, prefiere hablar y arreglar todo con calma.",
+      amor: "En el amor es muy romántico y cariñoso, pero a veces le cuesta decidir porque quiere que todos queden felices.",
+      amistad: "Es muy sociable, tiene muchos amigos y le encanta salir, escuchar música y verse bien.",
+      trabajo: "En el trabajo es muy justo, le gusta trabajar en equipo y que todo salga bien para todos.",
+      bueno: "Es amable, justo y muy buen amigo.",
+      malo: "Le cuesta decidir y a veces piensa mucho en lo que dicen los demás."
+    },
     {
   nombre: "Escorpio",
   fecha: "23 Oct - 21 Nov",
@@ -128,18 +153,21 @@ const singos = [
 
     
   ];
-
+function App() {
   return (
-    <div className="pagina">
-      <header className="header">
-        <h1>✨ MIS SIGNOS ✨</h1>
-        <p>Libra y Acuario</p>
-      </header>
+    <>
+      <Navbar />
 
-      {signos.map((s, i) => (
-        <ZodiacCard key={s.nombre} signo={s} alReves={i % 2 === 1} />
-      ))}
-    </div>
+      <div id="inicio" style={{ textAlign: "center", padding: "40px" }}>
+        <h1>✨ Mi Zodiaco ✨</h1>
+      </div>
+
+      <div id="signos" style={{ display: "flex", flexWrap: "wrap", gap: "20px", justifyContent: "center" }}>
+        {signos.map((signo) => (
+          <ZodiacCard key={signo.nombre} {...signo} />
+        ))}
+      </div>
+    </>
   )
 }
 

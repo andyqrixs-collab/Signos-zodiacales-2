@@ -1,6 +1,6 @@
 function Navbar() {
   return (
-    <nav style={{ background: "#6a0dad", padding: "15px", display: "flex", gap: "20px", justifyContent: "center" }}>
+    <nav style={{ background: "#6a0dad", padding: "15px", display: "flex", gap: "20px", justifyContent: "center", flexWrap: "wrap", position: "sticky", top: 0, zIndex: 100 }}>
       <a href="#inicio" style={{ color: "white", textDecoration: "none", fontWeight: "bold" }}>Inicio</a>
       <a href="#signos" style={{ color: "white", textDecoration: "none", fontWeight: "bold" }}>Signos</a>
       <a href="#enero" style={{ color: "white", textDecoration: "none" }}>Enero</a>
@@ -19,4 +19,4 @@ function Navbar() {
   );
 }
 
-export default Navbar;
+export default Navbar;         
