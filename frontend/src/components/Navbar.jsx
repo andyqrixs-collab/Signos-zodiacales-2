@@ -1,26 +1,22 @@
-function Navbar() {
+function Navbar({ signos }) {
   return (
-    <nav style={{
-      background: "#4b007a",
-      padding: "12px 20px",
-      display: "flex",
-      alignItems: "center",
-      justifyContent: "space-between",
-      position: "sticky",
-      top: 0,
-      zIndex: 100
-    }}>
-      <a href="#inicio" style={{ color: "white", textDecoration: "none", fontWeight: "bold", fontSize: "20px" }}>
+    <nav className="site-nav" aria-label="Navegación principal">
+      <a className="site-nav__brand" href="#inicio">
         🌙✨ Zodiaco
       </a>
-
-      <div style={{ display: "flex", gap: "15px", flexWrap: "wrap" }}>
-        <a href="#inicio" style={{ color: "white", textDecoration: "none", fontWeight: "bold" }}>Inicio</a>
-        <a href="#signos" style={{ color: "white", textDecoration: "none", fontWeight: "bold" }}>Signos</a>
-        <a href="#signos" style={{ color: "white", textDecoration: "none", fontWeight: "bold" }}>❤️ Amor</a>
-        <a href="#signos" style={{ color: "white", textDecoration: "none", fontWeight: "bold" }}>👯 Amistad</a>
-        <a href="#signos" style={{ color: "white", textDecoration: "none", fontWeight: "bold" }}>💼 Trabajo</a>
-        <a href="#signos" style={{ color: "white", textDecoration: "none", fontWeight: "bold" }}>⭐ Curiosidades</a>
+      <div className="site-nav__links">
+        <a href="#inicio">Inicio</a>
+        <a href="#signos">Signos</a>
+        <details className="site-nav__dropdown">
+          <summary>Elegir signo</summary>
+          <div className="site-nav__menu" aria-label="Signos del zodiaco">
+            {signos.map((signo, index) => (
+              <a key={signo} href={`#signo-${index + 1}`}>
+                {signo}
+              </a>
+            ))}
+          </div>
+        </details>
       </div>
     </nav>
   );
